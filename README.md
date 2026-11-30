@@ -70,25 +70,6 @@ The goal was to turn a raw sales CSV into a dashboard a business leader can read
 
 ---
 
-## ✅ Data Validation
-
-Before finalising the analysis, I checked the grain of the data (one row per order):
-
-| Check | Finding |
-|---|---|
-| Total rows | 1,710 |
-| Unique Order IDs | 100 |
-| Exact duplicate rows | 1,610 |
-| Region labels | Angola and Senegal are tagged with the region "India" |
-
-**Impact on KPIs:**
-
-| KPI | All rows (dashboard) | Deduplicated (100 orders) |
-|---|---|---|
-| Profit | $797.1M | $44.2M |
-| Revenue | $2,409.7M | $137.3M |
-| Units Sold | 9,092,169 | 512,871 |
-| Avg Shipping Days | 24.31 | 23.36 |
 
 **What holds either way:** offline is the larger channel, and orders peak in 2012.
 **What changes:** the regional ranking. Deduplicated, Europe narrowly leads Sub-Saharan Africa. Reassigning the two mislabeled orders puts Sub-Saharan Africa back in first place.
