@@ -2,7 +2,7 @@
 
 An interactive two-page Tableau dashboard on Amazon sales data. It tracks the core business KPIs (profit, revenue, units sold and shipping time) and breaks profit down by region, country, sales channel and year.
 
-![Homepage](homepage.png)
+![Homepage](Main%20page.png)
 
 ---
 
@@ -26,7 +26,7 @@ The goal was to turn a raw sales CSV into a dashboard a business leader can read
 | 📦 Units Sold | **9.1M** |
 | 🚚 Average Shipping Time | **24.3 days** |
 
-> Figures are computed on all 1,710 rows of the source file, matching the dashboard. See [Data Validation](#-data-validation) for the deduplicated values.
+> Figures are computed on all 1,710 rows of the source file, matching the dashboard. 
 
 ---
 
